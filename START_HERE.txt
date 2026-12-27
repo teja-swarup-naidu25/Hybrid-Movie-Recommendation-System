@@ -1,0 +1,22 @@
+PROJECT 2 — START HERE
+
+This repository contains:
+- Python source code and five reproducible Jupyter notebooks.
+- Streamlit dashboard source.
+- Data-source instructions, SQL schema, tests and verified evaluation summaries.
+
+The original MovieLens ZIP and generated processed/model assets are intentionally not committed. This keeps the public repository manageable and respects the dataset's separate terms.
+
+Local setup (Windows PowerShell):
+1. Download ml-32m.zip from https://grouplens.org/datasets/movielens/32m/
+2. Put it in raw_data/ml-32m.zip.
+3. Run:
+   py -3.13 -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   python -m pip install -r requirements.txt
+   python run_project.py
+4. Start:
+   python -m streamlit run dashboard/app.py
+
+The complete local ZIP previously supplied includes processed and trained assets for immediate local dashboard use. This GitHub source checkout rebuilds them from the original archive.
+Read README.md, data/README.md, docs/PROJECT_RESULTS.md and docs/DEPLOYMENT.md before running or deploying.
