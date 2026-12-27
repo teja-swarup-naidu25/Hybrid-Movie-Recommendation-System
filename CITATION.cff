@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use MovieLens 32M, cite GroupLens as described in data/README.md."
+title: "Hybrid Personalised Movie Recommendation System"
+type: software
+authors:
+  - family-names: "Contributors"
+    given-names: "Project2"
+version: 1.0.0
+date-released: 2026-12-27
