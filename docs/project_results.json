@@ -1,0 +1,77 @@
+{
+  "dataset": {
+    "ratings": 32000204,
+    "users": 200948,
+    "rated_movies": 84432,
+    "movie_catalog_rows": 87585,
+    "tag_applications": 2000072
+  },
+  "model_sample": {
+    "requested_user_ids": 12000,
+    "eligible_users": 11560,
+    "interactions": 1868477,
+    "training_interactions_through_2021": 1838876,
+    "validation_interactions_2022": 17905,
+    "test_interactions_2023": 11696
+  },
+  "validation": {
+    "year": 2022,
+    "users_evaluated": 334,
+    "best_ndcg": "Matrix factorisation",
+    "ndcg_at_10": 0.1011
+  },
+  "test": {
+    "year": 2023,
+    "users_evaluated": 252,
+    "models": [
+      {
+        "model": "Popularity",
+        "precision_at_10": 0.0234,
+        "recall_at_10": 0.0199,
+        "ndcg_at_10": 0.0227,
+        "catalog_coverage": 0.00048
+      },
+      {
+        "model": "Content-based",
+        "precision_at_10": 0.0508,
+        "recall_at_10": 0.0363,
+        "ndcg_at_10": 0.0664,
+        "catalog_coverage": 0.003505
+      },
+      {
+        "model": "Collaborative item-item",
+        "precision_at_10": 0.0607,
+        "recall_at_10": 0.0397,
+        "ndcg_at_10": 0.0769,
+        "catalog_coverage": 0.003014
+      },
+      {
+        "model": "Matrix factorisation",
+        "precision_at_10": 0.0778,
+        "recall_at_10": 0.0471,
+        "ndcg_at_10": 0.0975,
+        "catalog_coverage": 0.005047
+      },
+      {
+        "model": "Hybrid",
+        "precision_at_10": 0.0726,
+        "recall_at_10": 0.054,
+        "ndcg_at_10": 0.0955,
+        "catalog_coverage": 0.003414
+      }
+    ]
+  },
+  "evaluation_design": {
+    "train_through": 2021,
+    "validation": 2022,
+    "test": 2023,
+    "positive_rating_threshold": 4,
+    "k": 10
+  },
+  "caveats": [
+    "Collaborative and matrix-factorisation algorithms use a deterministic user sample and top 3,000 items.",
+    "Offline sample evaluation is not an online experiment or proof of real-world satisfaction.",
+    "MovieLens provides no demographic attributes.",
+    "Dataset terms are separate from the MIT code licence."
+  ]
+}
