@@ -1,0 +1,22 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Original dataset and generated large local data/model artifacts
+raw_data/*
+!raw_data/.gitkeep
+processed/*
+!processed/.gitkeep
+models/*
+!models/.gitkeep
+outputs/*
+!outputs/.gitkeep
