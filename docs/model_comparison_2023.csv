@@ -1,0 +1,6 @@
+model,precision_at_k,recall_at_k,ndcg_at_k,users_evaluated,catalog_coverage
+Popularity,0.0234,0.0199,0.0227,252,0.000480
+Content-based,0.0508,0.0363,0.0664,252,0.003505
+Collaborative item-item,0.0607,0.0397,0.0769,252,0.003014
+Matrix factorisation,0.0778,0.0471,0.0975,252,0.005047
+Hybrid,0.0726,0.0540,0.0955,252,0.003414
